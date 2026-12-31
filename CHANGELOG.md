@@ -11,6 +11,7 @@ under `reports/`.
 
 ## Unreleased
 
+- 2026-12-12: SECURITY.md states the project's scope, the supported versions (`main` and the `v1.0.0` tag) and how to report a vulnerability privately through GitHub private vulnerability reporting.
 - 2026-12-12: Tests for `models/eval` (`eval_detector`, `eval_forecaster` and their CLIs) on the 5k fixture with constant baseline models, so AUC, F1, per-class rates, MAE, RMSE, reduction and gate results are checked against hand-derived values.
 - 2026-12-12: Tests for `features/extractors.py`, the public window-extraction import surface: re-export identity, `FeatureWindow` aggregates, sliding-window cadence and argument validation.
 - 2026-11-03: Synthetic network addresses in the test fixtures and the CLI's sample generator moved from private ranges to the 198.18.0.0/15 benchmarking range, one /24 per original network with the last octet kept, so distinct addresses stay distinct. Tests: 348 passed, 9 skipped.
